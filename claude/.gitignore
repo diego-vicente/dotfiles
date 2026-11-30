@@ -28,6 +28,7 @@
 !get-session-title.sh
 !notify-needs-input.sh
 !notify-stop.sh
+!hooks/
 
 # Tracked: the curated permissions/plugins/prefs. The secret-bearing `env`
 # block (Honeycomb key, telemetry, email) lives in settings.local.json instead,
@@ -43,3 +44,4 @@ settings.local.json
 *.bak
 *.bak.*
 *.tmp.*
+__pycache__/
